@@ -1,0 +1,25 @@
+{
+  "id": "jable",
+  "name": "Jable",
+  "version": "1.2.2",
+  "description": "Jable.tv · 最近更新/热门/新片/标签 · 搜索 · HLS · 作者 TNJKL",
+  "author": "TNJKL",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "jable.tv",
+    "www.jable.tv",
+    "*.jable.tv",
+    "assets-cdn.jable.tv",
+    "assets.jable.tv",
+    "mushroomtrack.com",
+    "*.mushroomtrack.com"
+  ],
+  "capabilities": ["search"],
+  "aliases": ["jable.tv", "www.jable.tv"],
+  "baseUrl": "https://jable.tv",
+  "allowEmptyCatalog": true,
+  "noHostRotation": true,
+  "browserFingerprint": true
+}
